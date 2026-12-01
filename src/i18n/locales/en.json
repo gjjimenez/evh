@@ -1,0 +1,420 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Who We Are",
+    "services": "Huatulco Sustainable",
+    "pages": "Environmental Education",
+    "blog": "Multimedia",
+    "contact": "Contact",
+    "getQuote": "Learn More"
+  },
+  "hero": {
+    "badge": "HUATULCO SUSTAINABLE",
+    "title": "Leave No Trace",
+    "titleHighlight": "The planet needs us",
+    "subtitle": "When you travel by any means of transport, you can contribute to preserving forests and jungles.",
+    "cta": "Learn More",
+    "ctaSecondary": "Watch Video"
+  },
+  "ticker": {
+    "items": [
+      "Local customs and traditions",
+      "Species crossing, reduce your speed",
+      "Efficient water use",
+      "Inclusive destination",
+      "Get informed",
+      "No open fire",
+      "Do not pollute the environment",
+      "Waste recycling",
+      "Offset your carbon footprint",
+      "Healthy destination",
+      "Do not introduce or trade exotic species",
+      "Efficient energy use",
+      "Use organic or biodegradable products",
+      "No littering",
+      "Wildlife protection",
+      "Use protective equipment",
+      "Sustainable fishing",
+      "Prevent wildfires",
+      "Leave no trace",
+      "Hazardous waste",
+      "Sustainable development",
+      "Reduce your carbon footprint",
+      "Safe destination",
+      "Reduce noise",
+      "Fair and safe trade",
+      "Do not feed wildlife in their natural habitat",
+      "Biodiversity conservation"
+    ]
+  },
+  "about": {
+    "badge": "Since 2003",
+    "title": "Who",
+    "titleHighlight": "We Are",
+    "subtitle": "Equipo Verde Huatulco was born in 2003 as a citizen initiative committed to environmental conservation and sustainable tourism development in Bahías de Huatulco...",
+    "misionTitle": "Mission",
+    "misionDesc": "To be a leading citizen group in the integration and organization of the various social actors in tourism development in Bahías de Huatulco, generating synergies that allow building a joint and strategic path towards the region's sustainability.",
+    "visionTitle": "Vision",
+    "visionDesc": "To consolidate a sustainable tourism development model with a positive impact on the coastal region of Oaxaca by the year 2030.",
+    "learnMore": "Learn More",
+    "awardsLabel": "Award Winning"
+  },
+  "services": {
+    "badge": "Initiatives",
+    "title": "Huatulco",
+    "titleHighlight": "Sustainable",
+    "subtitle": "Discover our main initiatives for sustainable tourism development in Bahías de Huatulco.",
+    "learnMore": "Learn More",
+    "items": [
+      {
+        "icon": "earthcheck",
+        "title": "EarthCheck",
+        "subtitle": "Environmental Management",
+        "desc": "World-class certification and benchmarking system for sustainable travel and tourism."
+      },
+      {
+        "icon": "huella",
+        "title": "Leave No Trace",
+        "subtitle": "",
+        "desc": "Carbon footprint offset program for travelers visiting Bahías de Huatulco."
+      },
+      {
+        "icon": "compromiso",
+        "title": "Code of customs and traditions",
+        "subtitle": "for Sustainability",
+        "desc": "Social responsibility initiative that unites the tourism sector with the local community."
+      }
+    ]
+  },
+  "greenFuture": {
+    "badge": "Programs",
+    "title": "Environmental",
+    "titleHighlight": "Education",
+    "subtitle": "Environmental education represents one of the fundamental pillars of Equipo Verde Huatulco. Through permanent programs and campaigns, social awareness is promoted about the importance of environmental conservation, responsible use of natural resources, and citizen participation.",
+    "learnMore": "Learn More",
+    "programs": [
+      {
+        "title": "Environmental training in schools, workplaces and community centers",
+        "desc": "Implementation of continuous environmental training programs aimed at the population through educational institutions at all levels, from preschool to university."
+      },
+      {
+        "title": "Environmental and sustainability conferences and talks",
+        "desc": "Conferences and talks have been opened in different social and productive sectors to train, raise awareness and inform the population on sustainable development."
+      },
+      {
+        "title": "Installation of the collection center for waste separation and transfer",
+        "desc": "Scheduled in 2005 called Sábados de Acopio, which was developed for four years with the objective of raising awareness among the population about waste separation."
+      },
+      {
+        "title": "Participatory program for separation and collection of solid waste",
+        "desc": "Following the Sábados de Acopio program, the first Temporary Collection and Transfer Center was installed where the population can drop off their separated waste."
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      { "value": "2003", "suffix": "", "label": "Founded" },
+      { "value": "20", "suffix": "+", "label": "Years of experience" },
+      { "value": "10", "suffix": "+", "label": "Active programs" },
+      { "value": "100", "suffix": "%", "label": "Environmental commitment" }
+    ]
+  },
+  "portfolio": {
+    "badge": "Our Work",
+    "title": "Actions for",
+    "titleHighlight": "Huatulco",
+    "learnMore": "Learn more",
+    "items": [
+      { "title": "Beach Cleanup", "category": "Conservation" },
+      { "title": "Reforestation", "category": "Ecosystems" },
+      { "title": "Waste Separation", "category": "Recycling" },
+      { "title": "Environmental Education", "category": "Community" }
+    ]
+  },
+  "process": {
+    "badge": "Our Process",
+    "title": "Building a",
+    "titleHighlight": "Green Future",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Awareness",
+        "desc": "We promote environmental consciousness through educational programs across the community."
+      },
+      {
+        "number": "02",
+        "title": "Community Action",
+        "desc": "We organize conservation activities with the active participation of society."
+      },
+      {
+        "number": "03",
+        "title": "Sustainability",
+        "desc": "We generate sustainable models that balance tourism development with conservation."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Testimonials",
+    "title": "What They Say About",
+    "titleHighlight": "Equipo Verde Huatulco",
+    "items": [
+      {
+        "quote": "An exemplary citizen initiative that proves that tourism and environmental conservation can go hand in hand.",
+        "author": "Visitor",
+        "role": "Committed Tourist",
+        "rating": 5
+      },
+      {
+        "quote": "Thanks to Equipo Verde Huatulco I learned to travel in a more responsible and conscious way with the planet.",
+        "author": "Collaborator",
+        "role": "Hotel Sector",
+        "rating": 5
+      },
+      {
+        "quote": "Their environmental education work has transformed the way our community relates to the environment.",
+        "author": "Resident",
+        "role": "Local Community",
+        "rating": 5
+      }
+    ]
+  },
+  "partners": {
+    "title": "We work in partnership with organizations committed to sustainability"
+  },
+  "team": {
+    "badge": "Our Team",
+    "title": "Meet Our",
+    "titleHighlight": "Volunteers",
+    "members": [
+      { "name": "Volunteer", "role": "Programs Coordinator", "badge": "Volunteer" },
+      { "name": "Volunteer", "role": "Environmental Education", "badge": "Volunteer" },
+      { "name": "Volunteer", "role": "Community Relations", "badge": "Volunteer" }
+    ]
+  },
+  "blog": {
+    "badge": "Learn more",
+    "title": "Multimedia",
+    "titleHighlight": "",
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "posts": [
+      {
+        "title": "Huatulco moves towards carbon neutrality",
+        "category": "Sustainability",
+        "date": "April 15, 2024"
+      },
+      {
+        "title": "Waste separation workshop in primary schools",
+        "category": "Education",
+        "date": "April 20, 2024"
+      },
+      {
+        "title": "EarthCheck recognizes Bahías de Huatulco",
+        "category": "Recognition",
+        "date": "May 1, 2024"
+      }
+    ]
+  },
+  "blogPage": {
+    "seoTitle": "Blog | Equipo Verde Huatulco",
+    "seoDesc": "News, stories and progress from Equipo Verde Huatulco on environmental conservation and sustainable development in Bahías de Huatulco.",
+    "breadcrumbHome": "Home",
+    "badge": "News",
+    "title": "Our",
+    "titleHighlight": "stories",
+    "searchPlaceholder": "Search posts…",
+    "searchLabel": "Search",
+    "resultOne": "{n} result for",
+    "resultMany": "{n} results for",
+    "clear": "Clear",
+    "readMore": "Read more",
+    "emptyNoPosts": "No posts yet. Check back soon to read our stories.",
+    "emptyFiltered": "No posts match your search. Try different criteria.",
+    "paginationLabel": "Pagination",
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "recentPosts": "Recent posts",
+    "categories": "Categories",
+    "tags": "Tags",
+    "archives": "Archives",
+    "backToBlog": "Back to blog"
+  },
+  "socialCta": {
+    "title": "Join the Change!",
+    "subtitle": "At Equipo Verde Huatulco we believe sustainability is built with everyone's participation. We invite you to learn about our programs, collaborate in our initiatives and be part of the actions that drive a more sustainable future for Bahías de Huatulco and the Oaxacan coast.",
+    "cta": "Learn More"
+  },
+  "educacionAmbiental": {
+    "seoTitle": "Environmental Education | Equipo Verde Huatulco",
+    "seoDesc": "Environmental education is one of the fundamental pillars of Equipo Verde Huatulco. We promote social awareness about environmental conservation and citizen participation in Bahías de Huatulco.",
+    "title": "Environmental Education",
+    "subtitle": "Education for Conservation",
+    "intro": "Environmental education represents one of the fundamental pillars of Equipo Verde Huatulco.",
+    "lead": "Through permanent programs and campaigns, social awareness is promoted about the importance of environmental conservation, responsible use of natural resources, and citizen participation.",
+    "para1": "Through initiatives such as EarthCheck and the Code of Customs for Sustainable Development, activities are developed to strengthen environmental culture in the educational, tourism, business, and community sectors, inviting all social actors to commit to caring for the natural environment and sustainable development of the region.",
+    "img1Alt": "Community environmental education activity",
+    "img2Alt": "Conservation and reforestation program",
+    "galleryLabel": "Gallery",
+    "galleryTitle": "Our actions in pictures",
+    "galleryItems": [
+      { "n": 1,  "title": "Environmental training in schools, workplaces and community centers", "description": "Implementation of continuous environmental training programs for the population through educational institutions at all levels, from preschool to university." },
+      { "n": 2,  "title": "Environmental and sustainability conferences and talks", "description": "Conferences and talks have been opened in the same social and productive sectors in order to train, raise awareness and inform the population on sustainable development." },
+      { "n": 3,  "title": "Installation of the collection center for waste separation and transfer", "description": "Program started in 2005 called Sábados de Acopio (Collection Saturdays), which ran for four years with the goal of raising awareness among the population about waste separation." },
+      { "n": 4,  "title": "Participatory program for solid waste separation and collection", "description": "Following the Sábados de Acopio program, the first Temporary Collection and Transfer Center was installed where the population can drop off separated waste any day and at any time." },
+      { "n": 5,  "title": "Collection, separation and containment of batteries", "description": "Local community programs have been developed to prevent batteries from ending up in landfills, beaches, parks and gardens, always seeking proper final disposal." },
+      { "n": 6,  "title": "Children's workshops for reuse of solid waste", "description": "As part of the Sábado de Acopio programs, children's workshops for waste reuse were implemented in parallel, including the creation of various ornaments." },
+      { "n": 7,  "title": "Composting workshops", "description": "As part of waste reduction programs, composting workshops using vegetable organic waste have been implemented in the main hotels of the tourist development." },
+      { "n": 8,  "title": "Reforestation and mangrove conservation", "description": "Within the beach certification programs of the Huatulco Clean Beaches Committee, participation in mangrove reforestation has helped ensure their conservation." },
+      { "n": 9,  "title": "Tetrapack reuse workshops with communities for roof waterproofing", "description": "As part of waste reuse programs, communities have been engaged in reusing tetrapack waste as a protective material for roofs and wooden walls." },
+      { "n": 10, "title": "Permanent park, beach and garden cleanup programs", "description": "Coordination and participation in conservation and cleanup programs for parks and gardens with the Huatulco Clean Beaches and Local Agenda 21 committees, maintaining major beach cleanups." },
+      { "n": 12, "title": "Outreach through radio interviews, press conferences, e-newsletters and web", "description": "Permanent participation is maintained with print, radio and television media as tools to keep the community informed, as well as the website and electronic newsletters." },
+      { "n": 13, "title": "Participation in national and international environmental events", "description": "Permanent participation in various national and international environmental commemorative events to raise awareness and educate the local population." },
+      { "n": 14, "title": "Permanent environmental advertising and children's campaigns", "description": "As part of outreach and awareness efforts, campaigns related to actions such as 'Separating… has never been so easy' and the environmental actions of Gucháchì are maintained." },
+      { "n": 15, "title": "Joint campaigns with hotels and government institutions", "description": "In collaboration with the Federal Government, State Government and the Hotels and Motels Association of Bahías de Huatulco, various environmental outreach campaigns have been implemented for local and tourist populations." },
+      { "n": 16, "title": "Presence of Gucháchì (EVH mascot) at environmental and biodiversity events", "description": "The Equipo Verde Huatulco mascot participates in the different local environmental events that are continuously held in the region." },
+      { "n": 17, "title": "Promotion of business environmental certification programs", "description": "Collaboration with various local committees and the private sector in implementing environmental certification programs such as Environmental Quality, Clean Tourist Destination and EarthCheck." },
+      { "n": 18, "title": "Active participation in committees", "description": "Local Agenda 21, Copalita Tonameca River Basin, Huatulco Tourism Promotion, Municipal Maritime-Terrestrial Federal Zone, Huatulco Clean Beaches, Health and Huatulco Tourism Promotion." },
+      { "n": 19, "title": "Participation in Huatulco Airport, Huatulco National Park and Oaxacan Coast Basin councils", "description": "Active presence in the main collegiate bodies for environmental and tourism decision-making in the region, strengthening governance and sustainability-oriented decisions." }
+    ]
+  },
+  "codigoUsos": {
+    "seoTitle": "Code of Customs | Huatulco Sustainable | Equipo Verde Huatulco",
+    "seoDesc": "The Code of Customs for Sustainable Development is a social commitment based on international principles of sustainability, environmental responsibility, and responsible tourism.",
+    "breadcrumb": "HUATULCO SUSTAINABLE",
+    "logoCaption": "Code of Customs\nfor Sustainable Development",
+    "title": "Code of Customs",
+    "subtitle": "Social Commitment to Sustainability",
+    "lead": "With the goal of strengthening the sense of belonging and community participation, Equipo Verde Huatulco developed the Code of Customs for Sustainable Development, a social commitment based on international principles of sustainability, environmental responsibility, and responsible tourism.",
+    "para1": "This code promotes good practices related to biodiversity conservation, responsible waste management, efficient use of water and energy, social inclusion, fair trade, and respect for local traditions.",
+    "para2": "Its construction involved the participation of educational institutions, the business sector, civil society, and governmental authorities, establishing itself as a governance tool that guides collective actions toward the sustainable development of Bahías de Huatulco."
+  },
+  "carbonoNeutro": {
+    "seoTitle": "Huatulco Carbon Neutral | Equipo Verde Huatulco",
+    "seoDesc": "The Huatulco Carbon Neutral program allows visitors to offset their greenhouse gas emissions through the acquisition of carbon credits in international markets.",
+    "breadcrumb": "HUATULCO SUSTAINABLE",
+    "title": "Carbon Neutral",
+    "subtitle": "\"Leave No Trace\"",
+    "counterLabel": "PROGRESS IN TONS",
+    "counterValue": "8,065.13",
+    "counterMeta": "GOAL 131,908",
+    "lead": "As part of the sustainability strategies of Bahías de Huatulco, in 2011 the Huatulco Carbon Neutral program was created, focused on offsetting greenhouse gas emissions generated by tourist activity. Through the permanent campaign \"Leave No Trace\", visitors and tourists can voluntarily participate in offsetting the destination's carbon footprint through contributions used to acquire carbon credits in international markets via the Carbon Trade eXchange (CTX) platform.",
+    "quote": "This program promotes environmental awareness and strengthens the collective commitment toward more responsible and sustainable tourism.",
+    "steps": [
+      {
+        "icon": "plane",
+        "text": "When you travel by any means of transport and during your stay, you pollute the air (atmosphere)"
+      },
+      {
+        "icon": "globe",
+        "text": "and leave your carbon footprint, but in Huatulco you can neutralize it!"
+      },
+      {
+        "icon": "logo",
+        "text": "By contributing $10 MXN per night to the Huatulco Carbon Neutral program you offset your trip and ..."
+      },
+      {
+        "icon": "tree",
+        "text": "... you help us preserve forests and jungles because that money translates into more trees for the planet."
+      }
+    ]
+  },
+  "earthCheck": {
+    "seoTitle": "EarthCheck | Huatulco Sustainable | Equipo Verde Huatulco",
+    "seoDesc": "Bahías de Huatulco was the first tourist destination in Latin America to obtain EarthCheck Silver certification in 2005 and reached Master level in 2020.",
+    "breadcrumb": "HUATULCO SUSTAINABLE",
+    "title": "EarthCheck",
+    "lead": "Equipo Verde Huatulco has been driving the implementation of the international EarthCheck system since 2003, an environmental management and certification model based on the continuous measurement and improvement of socio-environmental indicators.",
+    "para1": "Thanks to this effort, Bahías de Huatulco obtained the EarthCheck Silver certification in 2005, becoming the first tourist destination in the Americas and third in the world to achieve it.",
+    "para2": "In 2020, Huatulco reached the EarthCheck Master level, consolidating itself as an international benchmark in tourism sustainability. The certification is currently in the renewal process.",
+    "para3": "The program integrates the participation of the private, academic, social and governmental sectors, strengthening governance and decision-making oriented toward regional sustainability.",
+    "charts": {
+      "energia": "Energy Consumption",
+      "agua": "Drinking Water Consumption",
+      "habitat": "Habitat Conservation Area",
+      "gei": "Greenhouse Gas Emissions",
+      "residuos": "Waste sent to landfills",
+      "verdes": "Green Spaces",
+      "referencia": "Reference",
+      "mejorPractica": "Best practice"
+    }
+  },
+  "aboutPage": {
+    "seoTitle": "Who We Are | Equipo Verde Huatulco",
+    "seoDesc": "Learn about the history and mission of Equipo Verde Huatulco, a civil association committed to environmental conservation and sustainable development in Bahías de Huatulco since 2003.",
+    "badge": "Who we are",
+    "title": "Equipo Verde Huatulco",
+    "somosTitle": "Huatulco Community Achievements",
+    "lead": "In 2006 it was formally established as a civil association, consolidating a space for social participation focused on building a sustainable future for the coastal region of Oaxaca.",
+    "block1": "Convinced that tourism and the environment must be in harmony, we work by integrating the various social, academic, business and governmental sectors to drive sustainability strategies that generate environmental, social and economic well-being.",
+    "block2": "Through international certification programs, environmental education and community participation, we promote actions that strengthen the conservation of natural resources and the quality of life of our communities.",
+    "img1Alt": "Community environmental education activity",
+    "img2Alt": "Natural resources conservation program",
+    "somosItems": [
+      { "title": "Efficient use of water resources", "description": "International quality drinking water and 100% treated wastewater reused for irrigation." },
+      { "title": "100% clean energy", "description": "90% wind energy supplied from the \"La Ventosa\" park in the Isthmus of Tehuantepec, Oax. and 10% hydroelectric." },
+      { "title": "Sustainable Airport", "description": "First sustainable international airport certified by EarthCheck in the American Continent." },
+      { "title": "Biodiversity conservation", "description": "Natural Protected Area for the conservation of marine and terrestrial flora and fauna, especially endangered species, coral reefs and mangroves." },
+      { "title": "Global warming mitigation", "description": "Neutralization of Greenhouse Gases through reforestation and conservation programs in Mexico." },
+      { "title": "Tourism services", "description": "First-class infrastructure with basic principles and planning for ecological, urban and tourism balance." },
+      { "title": "Certified beaches", "description": "\"Clean Beach\" certification for \"Chahué\" and \"El Órgano\" beaches and \"Blue Flag\" for \"Chahué\" beach." },
+      { "title": "Culture and tradition", "description": "Ceramic, obsidian, jade, flint and engraved stone pieces representing the religious, economic and social life of these peoples." },
+      { "title": "Teamwork", "description": "Synergy of more than 14 institutions from Civil Society, Private Sector, Academia and the three levels of Government." }
+    ]
+  },
+  "contact": {
+    "seoTitle": "Contact | Equipo Verde Huatulco",
+    "seoDesc": "Get in touch with Equipo Verde Huatulco. We are committed to environmental conservation and sustainable development in Bahías de Huatulco.",
+    "heroTitle": "Contact",
+    "infoAddress": "Address",
+    "infoAddressVal": "Bahías de Huatulco, Oaxaca, Mexico",
+    "infoPhone": "Phone",
+    "infoPhoneVal": "+52 (958) 587-0000",
+    "infoEmail": "Email",
+    "infoEmailVal": "contacto@equipoverdehuatulco.org",
+    "formBadge": "Write to us",
+    "formTitle": "Send us a message",
+    "formName": "Your name",
+    "formEmail": "Your email",
+    "formPhone": "Phone number",
+    "formSubject": "Subject",
+    "formMessage": "Message",
+    "formSend": "Send message",
+    "formSuccessTitle": "Message sent!",
+    "formSuccessDesc": "Thank you for contacting us. We will get back to you as soon as possible.",
+    "errRequired": "This field is required",
+    "errEmail": "Enter a valid email address",
+    "errMessageMin": "Message must be at least 10 characters"
+  },
+  "footer": {
+    "description": "Citizen initiative committed to environmental conservation and sustainable tourism development in Bahías de Huatulco.",
+    "company": "Company",
+    "quickLinks": "Quick Links",
+    "subscribe": "Subscribe",
+    "subscribeDesc": "Subscribe to our newsletter for the latest updates.",
+    "emailPlaceholder": "Your email address",
+    "subscribeBtn": "Subscribe",
+    "links": {
+      "company": ["Who We Are", "Huatulco Sustainable", "Environmental Education", "Contact"],
+      "quick": ["EarthCheck", "Leave No Trace", "Multimedia", "Privacy Policy"]
+    },
+    "copyright": "© 2024 Equipo Verde Huatulco. All rights reserved."
+  },
+  "aportacionesChart": {
+    "title": "CONTRIBUTIONS",
+    "unitLabel": "Contributions",
+    "loading": "Loading…",
+    "loadError": "Contributions could not be loaded.",
+    "empty": "No contributions to display.",
+    "goal": "Goal",
+    "remaining": "Remaining to goal"
+  },
+  "toneladasChart": {
+    "title": "TONNES CO2-e",
+    "subtitle": "Annual offset",
+    "unitLabel": "Tonnes",
+    "unit": "t",
+    "loading": "Loading…",
+    "loadError": "Offset tonnes could not be loaded.",
+    "empty": "No offsets to display yet."
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "¿Quiénes Somos?",
+    "services": "Huatulco Sostenible",
+    "pages": "Educación Ambiental",
+    "blog": "Multimedia",
+    "contact": "Contacto",
+    "getQuote": "Conoce mas"
+  },
+  "hero": {
+    "badge": "HUATULCO SOSTENIBLE",
+    "title": "No dejemos huella",
+    "titleHighlight": "El planeta nos necesita",
+    "subtitle": "Cuando realizas tu viaje por cualquier medio de transporte puedes aportar para conservar los bosques y las selvas.",
+    "cta": "Conoce mas",
+    "ctaSecondary": "Ver Video"
+  },
+  "ticker": {
+    "items": [
+      "Costumbres y tradiciones locales",
+      "Cruce de especies, disminuye la velocidad",
+      "Uso eficiente del agua",
+      "Destino inclusivo e incluyente",
+      "Infórmate",
+      "Prohibido uso de fuego",
+      "No contamines el medio ambiente",
+      "Reciclaje de residuos",
+      "Compensa tu huella de carbono",
+      "Destino saludable",
+      "No introducir o comerciar especies exóticas",
+      "Uso eficiente de la energía",
+      "Uso de productos orgánicos o biodegradables",
+      "No arrojar basura",
+      "Protección fauna silvestre",
+      "Uso de equipo de protección",
+      "Pesca sustentable",
+      "Prevenir incendios",
+      "No dejemos huella",
+      "Residuos peligrosos",
+      "Desarrollo sostenible",
+      "Disminuye tu huella de carbono",
+      "Destino seguro",
+      "Disminuye el sonido",
+      "Comercio justo y seguro",
+      "No alimentar especies en su habitat natural",
+      "Conservación de la biodiversidad"
+    ]
+  },
+  "about": {
+    "badge": "Desde 2003",
+    "title": "¿Quiénes",
+    "titleHighlight": "somos?",
+    "subtitle": "Equipo Verde Huatulco nace en el año 2003 como una iniciativa ciudadana comprometida con la conservación ambiental y el desarrollo turístico sostenible de Bahías de Huatulco...",
+    "misionTitle": "Misión",
+    "misionDesc": "Ser un grupo ciudadano líder en la integración y organización de los distintos actores sociales del desarrollo turístico de Bahías de Huatulco, generando sinergias que permitan construir de manera conjunta y estratégica un camino hacia la sostenibilidad de la región.",
+    "visionTitle": "Visión",
+    "visionDesc": "Consolidar un modelo de desarrollo turístico sostenible con impacto positivo en la región costera de Oaxaca al año 2030.",
+    "learnMore": "Conoce mas",
+    "awardsLabel": "Premio Ganador"
+  },
+  "services": {
+    "badge": "Iniciativas",
+    "title": "Huatulco",
+    "titleHighlight": "sostenible",
+    "subtitle": "Conoce nuestras principales iniciativas para un desarrollo turístico sostenible en Bahías de Huatulco.",
+    "learnMore": "Conoce mas",
+    "items": [
+      {
+        "icon": "earthcheck",
+        "title": "EarthCheck",
+        "subtitle": "Gestión Ambiental",
+        "desc": "Sistema de certificación y evaluación de referencia mundial para viajes y turismo sostenible."
+      },
+      {
+        "icon": "huella",
+        "title": "No Dejemos Huella",
+        "subtitle": "",
+        "desc": "Programa de compensación de huella de carbono para viajeros que visitan Bahías de Huatulco."
+      },
+      {
+        "icon": "compromiso",
+        "title": "Código de usos y costumbres",
+        "subtitle": "para la Sostenibilidad",
+        "desc": "Iniciativa de responsabilidad social que une al sector turístico con la comunidad local."
+      }
+    ]
+  },
+  "greenFuture": {
+    "badge": "Programas",
+    "title": "Educación",
+    "titleHighlight": "Ambiental",
+    "subtitle": "La educación ambiental representa uno de los pilares fundamentales de Equipo Verde Huatulco. A través de programas y campañas permanentes, se promueve la sensibilización social sobre la importancia de la conservación ambiental, el uso responsable de los recursos naturales y la participación ciudadana.",
+    "learnMore": "Conoce mas",
+    "programs": [
+      {
+        "title": "Capacitación ambiental en escuelas, centros de trabajo y centros comunitarios",
+        "desc": "Implementación de programas continuos de capacitación ambiental dirigidos a la población a través de instituciones educativas a todos los niveles, desde preescolar hasta universitario."
+      },
+      {
+        "title": "Conferencias y pláticas ambientales y de sostenibilidad",
+        "desc": "Se han abierto conferencias y pláticas en los distintos sectores sociales y productivos a fin de capacitar, sensibilizar e informar a la población en materia de desarrollo sostenible."
+      },
+      {
+        "title": "Instalación del centro de acopio para separación y transferencia de residuos",
+        "desc": "Programado en el 2005 llamado Sábados de Acopio al cual se desarrolló cuatro años con el objetivo de sensibilizar a la población en la separación de residuos."
+      },
+      {
+        "title": "Programa participativo de separación y acopio de residuos sólidos",
+        "desc": "Posterior al programa de Sábados de Acopio, se instaló el primer Centro de Acopio Temporal y Transferencia en donde la población puede dejar sus residuos separados."
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      { "value": "2003", "suffix": "", "label": "Año de fundación" },
+      { "value": "20", "suffix": "+", "label": "Años de trayectoria" },
+      { "value": "10", "suffix": "+", "label": "Programas activos" },
+      { "value": "100", "suffix": "%", "label": "Compromiso ambiental" }
+    ]
+  },
+  "portfolio": {
+    "badge": "Logros",
+    "title": "Comunidad",
+    "titleHighlight": "Huatulco",
+    "learnMore": "Conoce más",
+    "items": [
+      { "title": "Uso eficiente del recurso hídrico", "category": "" },
+      { "title": "100% energía limpia", "category": "" },
+      { "title": "Aeropuerto Sustentable", "category": "" },
+      { "title": "Conservación de la biodiversidad", "category": "" }
+    ]
+  },
+  "process": {
+    "badge": "Nuestro Proceso",
+    "title": "Construyendo un",
+    "titleHighlight": "Futuro Verde",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Sensibilización",
+        "desc": "Promovemos la conciencia ambiental a través de programas educativos en toda la comunidad."
+      },
+      {
+        "number": "02",
+        "title": "Acción Comunitaria",
+        "desc": "Organizamos actividades de conservación con la participación activa de la sociedad."
+      },
+      {
+        "number": "03",
+        "title": "Sostenibilidad",
+        "desc": "Generamos modelos sostenibles que equilibran el desarrollo turístico con la conservación."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Testimonios",
+    "title": "Lo Que Dicen de",
+    "titleHighlight": "Equipo Verde Huatulco",
+    "items": [
+      {
+        "quote": "Una iniciativa ciudadana ejemplar que demuestra que el turismo y la conservación ambiental pueden ir de la mano.",
+        "author": "Visitante",
+        "role": "Turista comprometido",
+        "rating": 5
+      },
+      {
+        "quote": "Gracias a Equipo Verde Huatulco aprendí a viajar de manera más responsable y consciente con el planeta.",
+        "author": "Colaborador",
+        "role": "Sector hotelero",
+        "rating": 5
+      },
+      {
+        "quote": "Su trabajo en educación ambiental ha transformado la manera en que nuestra comunidad se relaciona con el entorno.",
+        "author": "Habitante",
+        "role": "Comunidad local",
+        "rating": 5
+      }
+    ]
+  },
+  "partners": {
+    "title": "Trabajamos en alianza con organizaciones comprometidas con la sostenibilidad"
+  },
+  "team": {
+    "badge": "Nuestro Equipo",
+    "title": "Conoce a Nuestros",
+    "titleHighlight": "Voluntarios",
+    "members": [
+      { "name": "Voluntaria", "role": "Coordinadora de Programas", "badge": "Voluntaria" },
+      { "name": "Voluntario", "role": "Educación Ambiental", "badge": "Voluntario" },
+      { "name": "Voluntaria", "role": "Relaciones Comunitarias", "badge": "Voluntaria" }
+    ]
+  },
+  "blog": {
+    "badge": "Conoce más",
+    "title": "Multimedia",
+    "titleHighlight": "",
+    "readMore": "Leer Más",
+    "viewAll": "Ver Todo",
+    "posts": [
+      {
+        "title": "Huatulco avanza hacia la carbono neutralidad",
+        "category": "Sostenibilidad",
+        "date": "15 de Abril, 2024"
+      },
+      {
+        "title": "Taller de separación de residuos en escuelas primarias",
+        "category": "Educación",
+        "date": "20 de Abril, 2024"
+      },
+      {
+        "title": "EarthCheck reconoce a Bahías de Huatulco",
+        "category": "Reconocimientos",
+        "date": "1 de Mayo, 2024"
+      }
+    ]
+  },
+  "blogPage": {
+    "seoTitle": "Blog | Equipo Verde Huatulco",
+    "seoDesc": "Noticias, historias y avances de Equipo Verde Huatulco sobre conservación ambiental y desarrollo sostenible en Bahías de Huatulco.",
+    "breadcrumbHome": "Inicio",
+    "badge": "Noticias",
+    "title": "Nuestras",
+    "titleHighlight": "historias",
+    "searchPlaceholder": "Buscar publicaciones…",
+    "searchLabel": "Buscar",
+    "resultOne": "{n} resultado para",
+    "resultMany": "{n} resultados para",
+    "clear": "Limpiar",
+    "readMore": "Leer más",
+    "emptyNoPosts": "Aún no hay publicaciones. Vuelve pronto para conocer nuestras historias.",
+    "emptyFiltered": "No encontramos publicaciones con esos criterios. Intenta con otra búsqueda.",
+    "paginationLabel": "Paginación",
+    "prevPage": "Página anterior",
+    "nextPage": "Página siguiente",
+    "recentPosts": "Publicaciones recientes",
+    "categories": "Categorías",
+    "tags": "Etiquetas",
+    "archives": "Archivo",
+    "backToBlog": "Volver al blog"
+  },
+  "socialCta": {
+    "title": "¡ Súmate al cambio !",
+    "subtitle": "En Equipo Verde Huatulco creemos que la sostenibilidad se construye con la participación de todos. Te invitamos a conocer nuestros programas, colaborar en nuestras iniciativas y formar parte de las acciones que impulsan un futuro más sostenible para Bahías de Huatulco y la costa de Oaxaca.",
+    "cta": "Conoce mas"
+  },
+  "educacionAmbiental": {
+    "seoTitle": "Educación Ambiental | Equipo Verde Huatulco",
+    "seoDesc": "La educación ambiental es uno de los pilares fundamentales de Equipo Verde Huatulco. Promovemos la sensibilización social sobre conservación ambiental y participación ciudadana en Bahías de Huatulco.",
+    "title": "Educación Ambiental",
+    "subtitle": "Educación para la Conservación",
+    "intro": "La educación ambiental representa uno de los pilares fundamentales de Equipo Verde Huatulco.",
+    "lead": "A través de programas y campañas permanentes, se promueve la sensibilización social sobre la importancia de la conservación ambiental, el uso responsable de los recursos naturales y la participación ciudadana.",
+    "para1": "Mediante iniciativas como EarthCheck y el Código de Usos y Costumbres para el Desarrollo Sostenible, se desarrollan actividades orientadas a fortalecer la cultura ambiental en los sectores educativo, turístico, empresarial y comunitario, invitando a todos los actores sociales a comprometerse con el cuidado del entorno natural y el desarrollo sostenible de la región.",
+    "img1Alt": "Actividad de educación ambiental con la comunidad",
+    "img2Alt": "Programa de conservación y reforestación",
+    "galleryLabel": "Galería",
+    "galleryTitle": "Nuestras acciones en imágenes",
+    "galleryItems": [
+      { "n": 1,  "title": "Capacitación ambiental en escuelas, centros de trabajo y centros comunitarios", "description": "Implementación de programas continuos de capacitación ambiental dirigidos a la población a través de instituciones educativas a todos los niveles, desde preescolar hasta universitario." },
+      { "n": 2,  "title": "Conferencias y pláticas ambientales y de sustentabilidad", "description": "Se han abierto conferencias y pláticas en los mismos sectores sociales y productivos a fin de capacitar, sensibilizar e informar a la población en materia de desarrollo sustentable." },
+      { "n": 3,  "title": "Instalación del centro de acopio para separación y transferencia de residuos", "description": "Programa iniciado en el 2005 llamado Sábados de Acopio el cual se desarrolló cuatro años con el objetivo de sensibilizar a la población en la separación de residuos." },
+      { "n": 4,  "title": "Programa participativo de separación y acopio de residuos sólidos", "description": "Posterior al programa de Sábados de Acopio, se instaló el primer Centro de Acopio Temporal y Transferencia en donde la población puede dejar sus residuos separados cualquier día y a cualquier hora." },
+      { "n": 5,  "title": "Acopio, separación y confinamiento de pilas y baterías", "description": "Se han desarrollado programas locales de la sociedad para evitar que las pilas y baterías acaben en el relleno sanitario y playas, parques y jardines, buscando siempre la disposición final adecuada." },
+      { "n": 6,  "title": "Talleres infantiles de reutilización de residuos sólidos", "description": "Como parte de los programas de Sábado de Acopio, se implementaron paralelamente talleres infantiles para la reutilización de residuos con la elaboración de ornamentos variados." },
+      { "n": 7,  "title": "Talleres de elaboración de composta", "description": "Como parte de los programas de disminución de la generación de basura se han implementado talleres de elaboración de composta con los residuos orgánicos vegetales en los principales hoteles del desarrollo turístico." },
+      { "n": 8,  "title": "Reforestación y conservación de manglares", "description": "Dentro de los programas de certificación de playas del Comité Playas Limpias Huatulco se ha participado en la reforestación de manglares para garantizar su conservación." },
+      { "n": 9,  "title": "Talleres de reutilización de tetrapack con comunidades para impermeabilización de techos", "description": "Como parte de los programas de reutilización de residuos se ha trabajado con las comunidades en la reutilización de los residuos de tetrapack como material protector de techos y muros de madera." },
+      { "n": 10, "title": "Programas permanentes de limpieza de parques, playas y jardines", "description": "Se coordina y participa en programas de conservación y limpieza de parques y jardines con los comités Playas Limpias Huatulco y Agenda 21 Local, y se mantiene la magna limpieza de playas." },
+      { "n": 12, "title": "Difusión a través de entrevistas de radio, ruedas de prensa, boletines electrónicos y web", "description": "Se mantiene la participación permanente con los medios impresos, radio y televisión como herramientas para mantener informada a la comunidad, así como la página web y emisión de boletines electrónicos." },
+      { "n": 13, "title": "Participación en la conmemoración de eventos ambientales nacionales e internacionales", "description": "Se participa permanentemente en los diversos eventos conmemorativos nacionales e internacionales en materia ambiental con la finalidad de sensibilizar y capacitar a la población local." },
+      { "n": 14, "title": "Campañas permanentes de publicidad ambiental y campañas infantiles", "description": "Como parte de la difusión y sensibilización se mantienen campañas alusivas a las acciones como 'Separar… Nunca ha sido tan fácil' y las acciones ambientales de Gucháchì." },
+      { "n": 15, "title": "Campañas conjuntas con hoteles e instituciones gubernamentales", "description": "Con el Gobierno Federal, el Gobierno Estatal y la Asociación de Hoteles y Moteles de Bahías de Huatulco se han implementado diversas campañas de difusión ambiental dirigidas a las poblaciones local y turística." },
+      { "n": 16, "title": "Presencia de Gucháchì (mascota del EVH) en eventos ambientales y biodiversidad", "description": "La mascota del Equipo Verde Huatulco participa en los diferentes eventos locales medio ambientales que se desarrollan continuamente en la región." },
+      { "n": 17, "title": "Promoción de programas empresariales de certificación ambiental", "description": "Se colabora con los diversos comités locales y la iniciativa privada en la implementación de programas de certificación ambiental como Calidad Ambiental, Destino Turístico Limpio y EarthCheck." },
+      { "n": 18, "title": "Participación activa en los comités", "description": "Agenda 21 Local, Cuenca de los ríos Copalita Tonameca, Fomento Turístico de Huatulco, Municipal de Zona Federal Marítimo Terrestre, Playas Limpias Huatulco, Salud y de Fomento Turístico de Huatulco." },
+      { "n": 19, "title": "Participación en los consejos de Aeropuerto Huatulco, Parque Nacional Huatulco y Cuenca de la Costa de Oaxaca", "description": "Presencia activa en los principales órganos colegiados de decisión ambiental y turística de la región, fortaleciendo la gobernanza y la toma de decisiones orientadas a la sostenibilidad." }
+    ]
+  },
+  "codigoUsos": {
+    "seoTitle": "Código de Usos y Costumbres | Huatulco Sostenible | Equipo Verde Huatulco",
+    "seoDesc": "El Código de Usos y Costumbres para el Desarrollo Sostenible es un compromiso social basado en principios internacionales de sostenibilidad, responsabilidad ambiental y turismo responsable.",
+    "breadcrumb": "HUATULCO SOSTENIBLE",
+    "logoCaption": "Código de Usos y Costumbres\npara el Desarrollo Sostenible",
+    "title": "Código de Usos y Costumbres",
+    "subtitle": "Compromiso Social para la Sostenibilidad",
+    "lead": "Con el objetivo de fortalecer el sentido de pertenencia y la participación comunitaria, Equipo Verde Huatulco desarrolló el Código de Usos y Costumbres para el Desarrollo Sostenible, un compromiso social basado en principios internacionales de sostenibilidad, responsabilidad ambiental y turismo responsable.",
+    "para1": "Este código impulsa buenas prácticas relacionadas con la conservación de la biodiversidad, el manejo responsable de residuos, el uso eficiente del agua y energía, la inclusión social, el comercio justo y el respeto a las tradiciones locales.",
+    "para2": "Su construcción contó con la participación de instituciones educativas, sector empresarial, sociedad civil y autoridades gubernamentales, consolidándose como una herramienta de gobernanza que orienta las acciones colectivas hacia el desarrollo sostenible de Bahías de Huatulco."
+  },
+  "carbonoNeutro": {
+    "seoTitle": "Huatulco Carbono Neutro | Equipo Verde Huatulco",
+    "seoDesc": "El programa Huatulco Carbono Neutro permite a visitantes compensar sus emisiones de gases de efecto invernadero a través de la adquisición de bonos de carbono en mercados internacionales.",
+    "breadcrumb": "HUATULCO SOSTENIBLE",
+    "title": "Carbono Neutro",
+    "subtitle": "\"No dejemos huella\"",
+    "counterLabel": "AVANCE EN TONELADAS",
+    "counterValue": "8,065.13",
+    "counterMeta": "META 131,908",
+    "lead": "Como parte de las estrategias de sostenibilidad de Bahías de Huatulco, en 2011 surge el programa Huatulco Carbono Neutro, enfocado en compensar las emisiones de gases de efecto invernadero generadas por la actividad turística. A través de la campaña permanente \"No Dejemos Huella\", visitantes y turistas pueden participar voluntariamente en la compensación de la huella de carbono del destino mediante aportaciones destinadas a la adquisición de bonos de carbono en mercados internacionales a través de la plataforma Carbon Trade eXchange (CTX).",
+    "quote": "Este programa promueve la conciencia ambiental y fortalece el compromiso colectivo hacia un turismo más responsable y sostenible.",
+    "steps": [
+      {
+        "icon": "plane",
+        "text": "Cuando realizas tu viaje por cualquier medio de transporte y durante tu estancia, contaminas el aire (atmósfera)"
+      },
+      {
+        "icon": "globe",
+        "text": "y dejas tu huella de carbono, ¡pero en Huatulco la puedes neutralizar!"
+      },
+      {
+        "icon": "logo",
+        "text": "Al aportar $10 M.N. por noche al programa Huatulco Carbono Neutro neutralizas tu viaje y ..."
+      },
+      {
+        "icon": "tree",
+        "text": "... nos ayudas a conservar los bosques y selvas porque ese dinero se traduce en más árboles para el planeta."
+      }
+    ]
+  },
+  "earthCheck": {
+    "seoTitle": "EarthCheck | Huatulco Sostenible | Equipo Verde Huatulco",
+    "seoDesc": "Bahías de Huatulco fue el primer destino turístico de América Latina en obtener la certificación EarthCheck Silver en 2005 y alcanzó el nivel Master en 2020.",
+    "breadcrumb": "HUATULCO SOSTENIBLE",
+    "title": "EarthCheck",
+    "lead": "Equipo Verde Huatulco impulsa desde 2003 la implementación del sistema internacional EarthCheck, un modelo de gestión ambiental y certificación que se basa en la medición y mejora continua de indicadores socioambientales.",
+    "para1": "Gracias a este esfuerzo, Bahías de Huatulco obtuvo en 2005 la certificación EarthCheck Silver, convirtiéndose en el primer destino turístico del continente americano y el tercero en el mundo en lograrlo.",
+    "para2": "En 2020, Huatulco alcanzó el nivel EarthCheck Master, consolidándose como un referente internacional en sostenibilidad turística. Certificación que actualmente está en proceso de renovación.",
+    "para3": "El programa integra la participación del sector privado, académico, social y gubernamental, fortaleciendo la gobernanza y la toma de decisiones orientadas a la sostenibilidad regional.",
+    "charts": {
+      "energia": "Consumo de energía",
+      "agua": "Consumo de agua potable",
+      "habitat": "Área de conservación del hábitat",
+      "gei": "Emisiones Gases Efecto Invernadero",
+      "residuos": "Residuos enviados a rellenos sanitarios",
+      "verdes": "Espacios Verdes",
+      "referencia": "Referencia",
+      "mejorPractica": "Mejor práctica"
+    }
+  },
+  "aboutPage": {
+    "seoTitle": "¿Quiénes Somos? | Equipo Verde Huatulco",
+    "seoDesc": "Conoce la historia y misión de Equipo Verde Huatulco, asociación civil comprometida con la conservación ambiental y el desarrollo sostenible en Bahías de Huatulco desde 2003.",
+    "badge": "¿Quiénes somos?",
+    "title": "Equipo Verde Huatulco",
+    "somosTitle": "Logros Comunidad Huatulco",
+    "lead": "En 2006 se constituye formalmente como asociación civil, consolidando un espacio de participación social enfocado en construir un futuro sostenible para la región costera de Oaxaca.",
+    "block1": "Convencidos de que el turismo y el medio ambiente deben ser armónicos, trabajamos integrando a los distintos sectores sociales, académicos, empresariales y gubernamentales para impulsar estrategias de sostenibilidad que generen bienestar ambiental, social y económico.",
+    "block2": "A través de programas de certificación internacional, educación ambiental y participación comunitaria, promovemos acciones que fortalecen la conservación de los recursos naturales y la calidad de vida de nuestras comunidades.",
+    "img1Alt": "Actividad de educación ambiental comunitaria",
+    "img2Alt": "Programa de conservación de recursos naturales",
+    "somosItems": [
+      { "title": "Uso eficiente del recurso hídrico", "description": "Agua potable de calidad internacional y 100% aguas residuales tratadas y usadas para riego." },
+      { "title": "100% energía limpia", "description": "90% de energía eólica suministrada desde el parque \"La Ventosa\" en el Istmo de Tehuantepec, Oax. y 10% hidroeléctrica." },
+      { "title": "Aeropuerto Sustentable", "description": "Primer aeropuerto internacional sustentable certificado por EarthCheck en el Continente Americano." },
+      { "title": "Conservación de la biodiversidad", "description": "Área Natural Protegida para la conservación de la flora y fauna, marina y terrestre, en especial especies en peligro de extinción, arrecifes de coral y manglares." },
+      { "title": "Mitigación del calentamiento global", "description": "Neutralización de los Gases Efecto Invernadero con programas de reforestación y conservación en México." },
+      { "title": "Servicios turísticos", "description": "Infraestructura de primer nivel con principios básicos y ordenamiento para el equilibrio ecológico, urbano y turístico." },
+      { "title": "Playas certificadas", "description": "Certificación \"Playa Limpia\" de las playas \"Chahué\" y \"El Órgano\" y \"Bandera Azul\" playa \"Chahué\"." },
+      { "title": "Cultura y tradición", "description": "Piezas de cerámica, obsidiana, jade, sílex y piedras con grabados que representan la vida religiosa, económica y social de estos pueblos." },
+      { "title": "Trabajo en Equipo", "description": "Sinergia de más de 14 instituciones de la Sociedad Civil, Iniciativa Privada, Academia y los tres niveles de Gobierno." }
+    ]
+  },
+  "contact": {
+    "seoTitle": "Contacto | Equipo Verde Huatulco",
+    "seoDesc": "Ponte en contacto con Equipo Verde Huatulco. Estamos comprometidos con la conservación ambiental y el desarrollo sostenible de Bahías de Huatulco.",
+    "heroTitle": "Contacto",
+    "infoAddress": "Dirección",
+    "infoAddressVal": "Bahías de Huatulco, Oaxaca, México",
+    "infoPhone": "Teléfono",
+    "infoPhoneVal": "+52 (958) 587-0000",
+    "infoEmail": "Correo electrónico",
+    "infoEmailVal": "contacto@equipoverdehuatulco.org",
+    "formBadge": "Escríbenos",
+    "formTitle": "Envíanos un mensaje",
+    "formName": "Tu nombre",
+    "formEmail": "Tu correo",
+    "formPhone": "Teléfono",
+    "formSubject": "Asunto",
+    "formMessage": "Mensaje",
+    "formSend": "Enviar mensaje",
+    "formSuccessTitle": "¡Mensaje enviado!",
+    "formSuccessDesc": "Gracias por contactarnos. Te responderemos a la brevedad posible.",
+    "errRequired": "Este campo es requerido",
+    "errEmail": "Ingresa un correo válido",
+    "errMessageMin": "El mensaje debe tener al menos 10 caracteres"
+  },
+  "footer": {
+    "description": "Iniciativa ciudadana comprometida con la conservación ambiental y el desarrollo turístico sostenible de Bahías de Huatulco.",
+    "company": "Empresa",
+    "quickLinks": "Links Rápidos",
+    "subscribe": "Suscribirse",
+    "subscribeDesc": "Suscríbete a nuestro boletín para las últimas actualizaciones.",
+    "emailPlaceholder": "Tu correo electrónico",
+    "subscribeBtn": "Suscribirse",
+    "links": {
+      "company": ["¿Quiénes Somos?", "Huatulco Sostenible", "Educación Ambiental", "Contacto"],
+      "quick": ["EarthCheck", "No Dejemos Huella", "Multimedia", "Política de Privacidad"]
+    },
+    "copyright": "© 2024 Equipo Verde Huatulco. Todos los derechos reservados."
+  },
+  "aportacionesChart": {
+    "title": "APORTACIONES",
+    "unitLabel": "Aportaciones",
+    "loading": "Cargando…",
+    "loadError": "No se pudieron cargar las aportaciones.",
+    "empty": "Aún no hay aportaciones para mostrar.",
+    "goal": "Meta",
+    "remaining": "Falta para la meta"
+  },
+  "toneladasChart": {
+    "title": "TONELADAS CO2-e",
+    "subtitle": "Compensación anual",
+    "unitLabel": "Toneladas",
+    "unit": "t",
+    "loading": "Cargando…",
+    "loadError": "No se pudieron cargar las toneladas compensadas.",
+    "empty": "Aún no hay compensaciones para mostrar."
+  }
+}
